@@ -1,0 +1,320 @@
+{
+  "settingsVer": 2,
+  "settings": {
+    "balPop": 100,
+    "balV": 100,
+    "lev": 3,
+    "takerBps": 3.2,
+    "holdMode": 1,
+    "holdDays": 30,
+    "holdFloor": -0.005,
+    "exitFloor": -0.01,
+    "minHoldHours": 24,
+    "switchMinGain": 0.02,
+    "minDiff": 0.02,
+    "maxDays": 7,
+    "maxGap": 0.1,
+    "exitHours": 24,
+    "cooldownMin": 60,
+    "emaHours": 6,
+    "warmupMin": 60,
+    "universe": "wide",
+    "minVol": 200000,
+    "maxSpreadBps": 15,
+    "maxPositions": 1,
+    "switchDays": 3,
+    "reportHour": 21,
+    "altMaxLev": 3,
+    "rwaMaxLev": 3
+  },
+  "positions": [
+    {
+      "key": "BNBUSDT|BNB",
+      "sym": "BNBUSDT",
+      "label": "BNB",
+      "vTicker": "BNB",
+      "popShort": true,
+      "N": 300,
+      "lev": 3,
+      "entryPop": 769.45,
+      "entryV": 768.374,
+      "entryCost": 0.43245327920560567,
+      "openedAt": 1790992857690,
+      "lastAt": 1798314339925,
+      "earned": 6.290574326601147,
+      "earnedAtReport": 6.289413086577558,
+      "negSince": null,
+      "status": "move",
+      "net": 5.8280197217867284,
+      "liqPop": 72.1081400134295,
+      "liqV": 0
+    }
+  ],
+  "history": [
+    {
+      "sym": "XAGUSDT",
+      "label": "銀",
+      "openedAt": 1790872651100,
+      "closedAt": 1790992857690,
+      "net": -0.6112170194084441,
+      "earned": 0.035200183232667444
+    }
+  ],
+  "pairState": {
+    "BTCUSDT|BTC": "no",
+    "XAUUSDT|XAU": "no",
+    "QQQUSDT|QQQ": "no",
+    "XAGUSDT|XAG": "no",
+    "ETHUSDT|ETH": "no",
+    "SNDKUSDT|SNDK": "no",
+    "ENAUSDT|ENA": "no",
+    "AVAXUSDT|AVAX": "no",
+    "ZECUSDT|ZEC": "no",
+    "PONSUSDT|PONS": "no",
+    "SUIUSDT|SUI": "no",
+    "NEARUSDT|NEAR": "no",
+    "HYPEUSDT|HYPE": "no",
+    "TAOUSDT|TAO": "no",
+    "SOLUSDT|SOL": "no",
+    "MUUSDT|MU": "no",
+    "XRPUSDT|XRP": "no",
+    "WLDUSDT|WLD": "no",
+    "BZUSDT|BZ": "no",
+    "DOGEUSDT|DOGE": "no",
+    "ADAUSDT|ADA": "no",
+    "COINUSDT|COIN": "no",
+    "AAVEUSDT|AAVE": "no",
+    "HOODUSDT|HOOD": "no",
+    "SPCXUSDT|SPCX": "no",
+    "MSTRUSDT|MSTR": "no",
+    "CLUSDT|CL": "no",
+    "GOOGLUSDT|GOOGL": "no",
+    "LINKUSDT|LINK": "no",
+    "SOXLUSDT|SOXL": "no",
+    "TRUMPUSDT|TRUMP": "no",
+    "kPEPEUSDT|1000PEPE": "no",
+    "BNBUSDT|BNB": "no",
+    "NVDAUSDT|NVDA": "no",
+    "APTUSDT|APT": "no",
+    "TSLAUSDT|TSLA": "no",
+    "CRCLUSDT|CRCL": "no",
+    "AAOIUSDT|AAOI": "no",
+    "XLMUSDT|XLM": "no",
+    "ONDOUSDT|ONDO": "no",
+    "SMCIUSDT|SMCI": "no",
+    "LTCUSDT|LTC": "no",
+    "INTCUSDT|INTC": "no",
+    "WIFUSDT|WIF": "no",
+    "METAUSDT|META": "no",
+    "ORCLUSDT|ORCL": "no",
+    "DRAMUSDT|DRAM": "no",
+    "AMDUSDT|AMD": "no",
+    "ANTUSDT|ANT": "no",
+    "VVVUSDT|VVV": "no",
+    "XMRUSDT|XMR": "no",
+    "AAPLUSDT|AAPL": "no",
+    "NBISUSDT|NBIS": "no",
+    "ZROUSDT|ZRO": "no",
+    "CBRSUSDT|CBRS": "no",
+    "ARBUSDT|ARB": "no",
+    "STRKUSDT|STRK": "no",
+    "AMZNUSDT|AMZN": "no",
+    "LLYUSDT|LLY": "no",
+    "QCOMUSDT|QCOM": "no",
+    "UNIUSDT|UNI": "no",
+    "XPLUSDT|XPL": "no",
+    "MSFTUSDT|MSFT": "no",
+    "AMATUSDT|AMAT": "no",
+    "AVGOUSDT|AVGO": "no",
+    "GMEUSDT|GME": "no",
+    "XOMUSDT|XOM": "no",
+    "BCHUSDT|BCH": "no",
+    "PFEUSDT|PFE": "no",
+    "MRNAUSDT|MRNA": "no",
+    "FARTCOINUSDT|FARTCOIN": "no",
+    "SQQQUSDT|SQQQ": "no",
+    "SOXSUSDT|SOXS": "no",
+    "CRWVUSDT|CRWV": "no"
+  },
+  "notifyLast": {
+    "XAGUSDT|XAG": 1790870547731,
+    "BTCUSDT|BTC": 1790886717542,
+    "sw|XAGUSDT": 1790989837864,
+    "sw|BNBUSDT": 1794583527523
+  },
+  "tgOffset": 263225877,
+  "ema": {
+    "SNDKUSDT|SNDK": {
+      "v": -0.028487881291583105,
+      "t": 1798221934918,
+      "since": 1790905547498
+    },
+    "ENAUSDT|ENA": {
+      "v": -0.0007360553146375754,
+      "t": 1798233940925,
+      "since": 1790905547498
+    },
+    "ZECUSDT|ZEC": {
+      "v": -0.07336887246970801,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "SUIUSDT|SUI": {
+      "v": -0.0029436512805553886,
+      "t": 1798281940465,
+      "since": 1790905547498
+    },
+    "NEARUSDT|NEAR": {
+      "v": 0.00013038460667172343,
+      "t": 1798276237393,
+      "since": 1790905547498
+    },
+    "HYPEUSDT|HYPE": {
+      "v": -0.000967449869461854,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "BTCUSDT|BTC": {
+      "v": -0.020217223329117323,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "SOLUSDT|SOL": {
+      "v": -0.00006851037703214383,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "MUUSDT|MU": {
+      "v": -0.07287609876089822,
+      "t": 1798218948579,
+      "since": 1790905547498
+    },
+    "XAUUSDT|XAU": {
+      "v": 0.015124696733393318,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "XRPUSDT|XRP": {
+      "v": -2.4913230274413174e-12,
+      "t": 1798312535698,
+      "since": 1790905547498
+    },
+    "QQQUSDT|QQQ": {
+      "v": 0.014774321505997091,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "XAGUSDT|XAG": {
+      "v": 0.015129529247576134,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "ETHUSDT|ETH": {
+      "v": -0.022879469873420714,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "AAVEUSDT|AAVE": {
+      "v": -0.06460353744586536,
+      "t": 1798314339925,
+      "since": 1790905547498
+    },
+    "SPCXUSDT|SPCX": {
+      "v": 0.004182549051191147,
+      "t": 1798209331415,
+      "since": 1790905547498
+    },
+    "SOXLUSDT|SOXL": {
+      "v": 0.005293101320859854,
+      "t": 1798295737921,
+      "since": 1790905547498
+    },
+    "BNBUSDT|BNB": {
+      "v": 0.003072786995148281,
+      "t": 1798314339925,
+      "since": 1790916036507
+    },
+    "DOGEUSDT|DOGE": {
+      "v": 7.691361508364639e-7,
+      "t": 1798314339925,
+      "since": 1793641836215
+    },
+    "NVDAUSDT|NVDA": {
+      "v": -0.04839263012425836,
+      "t": 1798225265590,
+      "since": 1793703328291
+    },
+    "ANTUSDT|ANT": {
+      "v": 0.00676268154138636,
+      "t": 1798314339925,
+      "since": 1795183836279
+    },
+    "XMRUSDT|XMR": {
+      "v": 0.00021231131055302104,
+      "t": 1798314049640,
+      "since": 1795707325708
+    },
+    "STRKUSDT|STRK": {
+      "v": 0.006895218962048665,
+      "t": 1798314339925,
+      "since": 1796189727754
+    },
+    "METAUSDT|META": {
+      "v": 0.01180745759034955,
+      "t": 1798208138346,
+      "since": 1796654732654
+    },
+    "TAOUSDT|TAO": {
+      "v": -0.0018433664959684962,
+      "t": 1798314339925,
+      "since": 1797256524758
+    },
+    "MSTRUSDT|MSTR": {
+      "v": 0.06944490189996701,
+      "t": 1798314339925,
+      "since": 1797260127057
+    },
+    "VVVUSDT|VVV": {
+      "v": -0.00000767457251106706,
+      "t": 1798212647008,
+      "since": 1797306924782
+    },
+    "UNIUSDT|UNI": {
+      "v": 0.0001071177391893735,
+      "t": 1798290053546,
+      "since": 1797527753959
+    },
+    "LINKUSDT|LINK": {
+      "v": 0.024493568833769862,
+      "t": 1798210857366,
+      "since": 1797608739756
+    },
+    "COINUSDT|COIN": {
+      "v": 0.048902927836159314,
+      "t": 1798314339925,
+      "since": 1797868533690
+    },
+    "SOXSUSDT|SOXS": {
+      "v": 0.264198797476028,
+      "t": 1798221048243,
+      "since": 1797886870585
+    },
+    "CRWVUSDT|CRWV": {
+      "v": -0.019828084739410543,
+      "t": 1798185653943,
+      "since": 1797928535584
+    },
+    "FARTCOINUSDT|FARTCOIN": {
+      "v": -0.001271280582227794,
+      "t": 1798313135285,
+      "since": 1797981636760
+    },
+    "kPEPEUSDT|1000PEPE": {
+      "v": 0.001569383300404923,
+      "t": 1798291535854,
+      "since": 1798184144468
+    }
+  },
+  "lastTopKey": null,
+  "lastReportDay": "2026-12-26"
+}
